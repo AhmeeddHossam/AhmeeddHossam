@@ -4,8 +4,6 @@
 
 ![Typing line: Software Engineer, ERP Implementation and SQL Developer, Full Stack, Applied AI](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=8FB9A8&center=true&vCenter=true&width=720&lines=Software+Engineer;ERP+Implementation+%26+SQL+Developer;Full+Stack+%E2%80%A2+React+%C2%B7+Node.js+%C2%B7+FastAPI;Applied+AI+%E2%80%A2+NLP+%26+LLMs)
 
-![Profile views](https://komarev.com/ghpvc/?username=AhmeeddHossam&style=flat-square&color=7d9bb5&label=PROFILE+VIEWS)
-
 </div>
 
 ![Soft gradient divider](https://capsule-render.vercel.app/api?type=rect&height=2&color=0:8fb9a8,50:89a7c2,100:a99bc4)
